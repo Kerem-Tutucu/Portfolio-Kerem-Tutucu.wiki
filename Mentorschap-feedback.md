@@ -29,7 +29,7 @@ Dit gaat goed, maar kan nog iets beter.
 
 ---
 
-### 🧑‍🏫 Workshops voorbereiden en begeleiden
+### Workshops voorbereiden en begeleiden
 
 **Beoordeling:**
 `Tekort ---------|---()---------------- Teveel`
