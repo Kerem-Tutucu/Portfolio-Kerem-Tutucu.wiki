@@ -1,36 +1,67 @@
-> # Zelfreflectie Feedback
-> ### Je bent één keer per week aanwezig op het afgesproken moment
-> Tekort -------------()-|------------- Teveel
-> 
-> **Verbeteringen:** Ben 2x niet gekomen 1e had stage gesprek, 2e was ik ziek
-> 
-> ### Je stapt actief op eerstejaars studenten af om ze te helpen
-> Tekort --------------|()-------------- Teveel
-> 
-> **Verbeteringen:** Ik laat hun eerst zelf onderzoek doen.
-> 
-> ### Je luistert, vat samen en vraagt door bij het helpen van studenten
-> Tekort --------------()-|------------- Teveel
-> 
-> **Verbeteringen:** Kan iets beter
-> 
-> ### Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
-> Tekort ---------|---()---------------- Teveel
-> 
-> **Verbeteringen:** Dat doe ik niet vaak
-> 
-> ### Je beantwoordt vragen over HTML, CSS en JS
-> Tekort -------------|-()-------------- Teveel
-> 
-> **Verbeteringen:** Geen.
-> 
-> ### Je doet code/design reviews op leertaken
-> Tekort ()---------|------------------- Teveel
-   **Verbeteringen:** at heb ik een x kunnen doen, ik ben er nooit op vrijdag.
-> 
-> **Verbeteringen:** evt wisselen
-> 
-> ### Je geeft feedback in issues van eerstejaars
-> Tekort -----------()---|-------------- Teveel
-> 
+
+
+# Zelfreflectie – Feedback
+
+### Aanwezigheid
+
+**Beoordeling:**
+`Tekort -------------()-|------------- Teveel`
+**Toelichting:**
+Ik ben twee keer niet gekomen — de eerste keer vanwege een stagegesprek en de tweede keer omdat ik ziek was.
+
+---
+
+### Actief eerstejaars helpen
+
+**Beoordeling:**
+`Tekort --------------|()-------------- Teveel`
+**Toelichting:**
+Ik laat eerstejaars eerst zelf onderzoek doen voordat ik ze help.
+
+---
+
+### Luisteren, samenvatten en doorvragen
+
+**Beoordeling:**
+`Tekort --------------()-|------------- Teveel`
+**Toelichting:**
+Dit gaat goed, maar kan nog iets beter.
+
+---
+
+### 🧑‍🏫 Workshops voorbereiden en begeleiden
+
+**Beoordeling:**
+`Tekort ---------|---()---------------- Teveel`
+**Toelichting:**
+Ik bereid de workshops niet vaak voor, dat kan beter.
+
+---
+
+### Vragen over HTML, CSS en JS beantwoorden
+
+**Beoordeling:**
+`Tekort -------------|-()-------------- Teveel`
+**Toelichting:**
+Geen verbeterpunten op dit moment.
+
+---
+
+### Code / Design Reviews op leertaken
+
+**Beoordeling:**
+`Tekort ()---------|------------------- Teveel`
+**Toelichting:**
+Dat heb ik één keer kunnen doen, maar ik ben er nooit op vrijdag.
+**Verbeterpunt:** eventueel wisselen van dag.
+
+---
+
+### Feedback geven in issues van eerstejaars
+
+**Beoordeling:**
+`Tekort -----------()---|-------------- Teveel`
+**Toelichting:**
+Hier heb ik al ervaring mee, maar ik wil dit vaker doen.
+
 
