@@ -1,4 +1,14 @@
- Probleemoplossend vermogen
+ Meethodishe halen
+3.1.1 Richt in overleg projecten in volgens de development-lifecycle
+
+
+
+3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+
+3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+
+
+Probleemoplossend vermogen
 
 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 Ik ben begonnen met een nieuw protfolio en daarvoor heb ik een breakdown gemaakt.
