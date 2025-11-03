@@ -1,4 +1,4 @@
- Meethodishe halen
+ ##Meethodishe halen
 3.1.1 Richt in overleg projecten in volgens de development-lifecycle
 
 
@@ -6,6 +6,15 @@
 3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
 
 3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+
+Ik heb via evrschillende browsers gecheckt of het daarop gaat ook via browserstack heb ik vewerkt dit heb ik allemaal in ene issue verwerkt. https://github.com/fdnd-agency/herstelkompas/issues/39 
+
+##samenwerken
+
+3.2.1 Organiseert samenwerking en signaleert verbeterpunten op gebied van efficiëntie en effectiviteit.
+
+
+
 
 
 Probleemoplossend vermogen
