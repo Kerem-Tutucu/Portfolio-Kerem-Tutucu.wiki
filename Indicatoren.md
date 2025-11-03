@@ -2,7 +2,7 @@
 
 ### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team
 
-Ik documenteer mijn voortgang op een **professionele manier** via de *projectboard* en mijn **eigen issues**. In elke issue beschrijf ik duidelijk wat er moet gebeuren, wat ik al heb afgerond en wat ik nog nodig heb om verder te kunnen. Hierdoor blijft mijn team op de hoogte en kunnen we efficiënt samenwerken.
+Ik documenteer mijn voortgang op een **professionele manier** via de *projectboard* en mijn **[issues](https://github.com/fdnd-agency/herstelkompas/issues/39)**. In elke issue beschrijf ik duidelijk wat er moet gebeuren, wat ik al heb afgerond en wat ik nog nodig heb om verder te kunnen. Hierdoor blijft mijn team op de hoogte en kunnen we efficiënt samenwerken.
 
 ---
 
@@ -16,7 +16,7 @@ Ik heb geleerd dat een sterk ontwerp niet alleen visueel aantrekkelijk moet zijn
 
 ### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken
 
-Voor mijn **portfolio** heb ik meerdere **schetsen en designvarianten** gemaakt om verschillende ideeën en oplossingsrichtingen te verkennen. Door te experimenteren met **kleuren en lay-outs** kreeg ik beter inzicht in wat het beste werkt voor de uiteindelijke gebruikerservaring.
+Voor mijn **portfolio** heb ik meerdere **schetsen en [Design varianten](https://www.figma.com/design/xRrEG1zE0cdNjJbu7bydR1?fuid=1506596070057498784&prev-plan-id=1417425352965284834&prev-plan-type=team&prev-selected-view=recentsAndSharing)** gemaakt om verschillende ideeën en oplossingsrichtingen te verkennen. Door te experimenteren met **kleuren en lay-outs** kreeg ik beter inzicht in wat het beste werkt voor de uiteindelijke gebruikerservaring.
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend-code en gebruikt daarbij tools en frameworks
 
