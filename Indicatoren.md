@@ -1,36 +1,41 @@
- ##Meethodishe halen
-3.1.1 Richt in overleg projecten in volgens de development-lifecycle
+## Communiceren
 
+### 3.3.3 Documenteert op professionele wijze en bespreekt voortgang binnen het team
 
+Ik documenteer mijn voortgang op een **professionele manier** via de *projectboard* en mijn **eigen issues**. In elke issue beschrijf ik duidelijk wat er moet gebeuren, wat ik al heb afgerond en wat ik nog nodig heb om verder te kunnen. Hierdoor blijft mijn team op de hoogte en kunnen we efficiënt samenwerken.
 
-3.1.2 Combineert onderbouwd principes, standaarden en best-practices op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
+---
 
-3.1.3 Houdt rekening met belangen van eindgebruikers, valideert door middel van testen en verwerkt testresultaten.
+## Probleemoplossend vermogen
 
-Ik heb via evrschillende browsers gecheckt of het daarop gaat ook via browserstack heb ik vewerkt dit heb ik allemaal in ene issue verwerkt. https://github.com/fdnd-agency/herstelkompas/issues/39 
+### 3.4.1 Analyseert een vraag, signaleert knelpunten en kiest onderbouwd een oplossingsrichting
 
-##samenwerken
+Voor mijn **Figma-design** vroeg ik actief **feedback aan mijn teamgenoten**, onder andere tijdens de *design critique* bij **Recep** en **Anouar**. Tijdens de **designpresentatie bij Zelfzorg aan Zee** heb ik geleerd hoe belangrijk het is om ontwerpkeuzes goed te kunnen **onderbouwen**.
+Het gaat niet alleen om hoe iets eruitziet, maar vooral **waarom** het op die manier is ontworpen — bijvoorbeeld om de **gebruiksvriendelijkheid** en **toegankelijkheid** te verbeteren.
+Ik heb geleerd dat een sterk ontwerp niet alleen visueel aantrekkelijk moet zijn, maar ook **logisch, duidelijk en prettig in gebruik** voor alle bezoekers.
 
-3.2.1 Organiseert samenwerking en signaleert verbeterpunten op gebied van efficiëntie en effectiviteit.
+### 3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken
 
+Voor mijn **portfolio** heb ik meerdere **schetsen en designvarianten** gemaakt om verschillende ideeën en oplossingsrichtingen te verkennen. Door te experimenteren met **kleuren en lay-outs** kreeg ik beter inzicht in wat het beste werkt voor de uiteindelijke gebruikerservaring.
 
+### 3.4.3 Bedenkt en implementeert complexe frontend-code en gebruikt daarbij tools en frameworks
 
+Ik heb gewerkt met **Directus** om **data dynamisch op te halen**, bijvoorbeeld door informatie op te vragen per **ID**. Hierdoor leerde ik hoe ik complexe data-structuren kan verwerken binnen een frontend-framework zoals **SvelteKit**. Dit hielp mij om mijn technische vaardigheden verder te ontwikkelen.
 
+---
 
-Probleemoplossend vermogen
+## Professionele ontwikkeling
 
-3.4.2 Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
-Ik ben begonnen met een nieuw protfolio en daarvoor heb ik een breakdown gemaakt.
+### 3.5.1 Volgt aangeboden internationale ontwikkelingen in het vakgebied en maakt onder begeleiding keuzes over eigen ontwikkeling
 
+Ik ben regelmatig aanwezig bij de **We Love Web**-sessies, waar professionals zoals **Tolga Donar** hun kennis delen over actuele trends en tools in het vakgebied. Dit inspireert mij om up-to-date te blijven en nieuwe technieken te ontdekken.
 
-s15 Lerenvermogen
-3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
-Wij hebben via de teamcanvas bespreek gemaakt wat onze capicatitein zijn en beperkingen nu heb ik verteld dat ik minder goed ben qua data maar dat ik het wel graag wil proberen. hier waren ze positief bij en gaven me ddaarom taken met data. verder heb ik rekening gehouden met ander mans beperkingen zoals day dylan documentaties lastig vind
+### 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen
 
-s15 Lerenvermogen
-3.2.2 Draagt verantwoording voor eigen resultaten, benoemt teamresultaten en informeert belanghebbenden over de voortgang.
-via teams heb ik vaak naar feedback gevraagd over me voortgang en als het klaar is dat ze me pull request kunnen checken.
+Tijdens de lessen heb ik geleerd dat het vaak handiger is om met **HSL-kleuren** te werken in plaats van RGB. Deze kennis heb ik meteen toegepast in mijn projecten. Ook deel ik regelmatig mijn ervaringen binnen de **tribe**, zodat we van elkaar kunnen leren en elkaars werk kunnen verbeteren.
 
-s15 code design review
+### 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar
+
+Tijdens de **stand-ups** geef ik eerlijk aan wanneer bepaalde taken meer tijd kosten, bijvoorbeeld omdat ik werk met **data-integraties** waar ik nog moeite mee heb. Dit bespreek ik open binnen mijn team, zodat we elkaar kunnen helpen en de planning realistisch kunnen houden.
 
 
