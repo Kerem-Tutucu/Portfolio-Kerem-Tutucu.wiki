@@ -1,71 +1,146 @@
-### Gastspreker – Decathlon (voor CMD-college)
+# Gastcollege – Decathlon
 
-Onze gastspreker is een oud-CMD-student die momenteel werkt als **Staff Engineer bij Decathlon**. Tijdens het college vertelde hij hoe de opleiding destijds nog “Interactieve Media” heette en hoe zijn carrière zich heeft ontwikkeld richting e-commerce en engineering.
-![WhatsApp Image 2025-11-21 at 13 37 48_876d4111](https://github.com/user-attachments/assets/e72dce94-8bf3-4d64-815e-4df8f6b5d466)
+### Introductie
 
+Onze gastspreker is een oud-CMD-student die inmiddels werkt als **Staff Engineer bij Decathlon**. Tijdens het college vertelde hij over zijn loopbaan in e-commerce engineering en het feit dat de opleiding destijds nog “Interactieve Media” heette.
 
-Decathlon is een **internationaal Frans retailbedrijf** dat sportartikelen verkoopt. Het bedrijf is actief in **79 landen**, waaronder Nederland. Hier staat Decathlon bekend om de combinatie van fysieke winkels en een sterke focus op de groei van online verkoop. De afgelopen jaren probeert Decathlon steeds meer de traditionele winkelervaring te verbinden met online kanalen.
-![WhatsApp Image 2025-11-21 at 13 37 48_6f938bb2](https://github.com/user-attachments/assets/cd6f61e0-a2ca-4025-9dd1-043b50db175a)
-
-
-In Nederland opent Decathlon een nieuw kantoor in Amsterdam, vooral gericht op **e-commerce, data en het gebruik van AI**. Vanuit dit kantoor wordt gebouwd aan de internationale e-commerce infrastructuur.
-
-![WhatsApp Image 2025-11-21 at 13 37 48_57e465fb](https://github.com/user-attachments/assets/17f2f68a-ffe2-49c4-be7e-06ac9fb9f06c)
-![WhatsApp Image 2025-11-21 at 13 37 48_3a404773](https://github.com/user-attachments/assets/11f70b99-248e-4e0a-9e56-b7c3f53e9c16)
-
-
-De gastspreker gaf inzicht in hoe e-commerce bij Decathlon is georganiseerd. Er bestaan verschillende gespecialiseerde teams die elk werken aan een specifiek onderdeel van de customer journey, zoals:
-
-* **Navigatie Team** – verantwoordelijk voor zoekfunctionaliteit en navigatie, zodat klanten snel de juiste producten vinden.
-* **Product Page Team** – beheert en ontwikkelt alle productpagina’s.
-* Daarnaast zijn er diverse andere teams die samen de bovenste lagen van de funnel vormgeven.
-
-Deze structuur zorgt ervoor dat elk team zich kan verdiepen in één specifiek domein van de gebruikerservaring, terwijl ze samenwerken aan één wereldwijd e-commerce platform.
+![WhatsApp Image 2025-11-21 at 13 37 48\_876d4111](https://github.com/user-attachments/assets/e72dce94-8bf3-4d64-815e-4df8f6b5d466)
 
 ---
 
-## The Stack
+## Over Decathlon
 
-De frontend-stack van Decathlon bestaat uit **Next.js, TypeScript, React, Node en Java**.
-**Next.js** is een React-framework waarmee je full-stack applicaties kunt bouwen. Het combineert client-side functionaliteit met features zoals server-side rendering en API-routes, waardoor het geschikt is voor snelle, schaalbare e-commerce omgevingen.
+Decathlon is een **internationaal Frans retailbedrijf** gespecialiseerd in sportartikelen. Het bedrijf is actief in **79 landen**, waaronder Nederland. In Nederland staat Decathlon bekend om de combinatie van grote fysieke winkels en een sterk groeiende online omgeving.
 
-Decathlon werkt vanuit één grote repository: een centrale codebase waar dagelijks nieuwe updates in landen over de hele wereld worden uitgerold.
+De afgelopen jaren richt Decathlon zich op het verbinden van fysieke winkels met digitale platformen. Online vormt daarbij een steeds belangrijker onderdeel van de totale klantreis.
+
+![WhatsApp Image 2025-11-21 at 13 37 48\_6f938bb2](https://github.com/user-attachments/assets/cd6f61e0-a2ca-4025-9dd1-043b50db175a)
+
+Decathlon opent daarnaast een nieuw kantoor in Amsterdam. Dit kantoor focust op:
+
+* **E-commerce**
+* **Data**
+* **AI-toepassingen**
+* De internationale digitale infrastructuur van Decathlon
+
+![WhatsApp Image 2025-11-21 at 13 37 48\_57e465fb](https://github.com/user-attachments/assets/17f2f68a-ffe2-49c4-be7e-06ac9fb9f06c)
+![WhatsApp Image 2025-11-21 at 13 37 48\_3a404773](https://github.com/user-attachments/assets/11f70b99-248e-4e0a-9e56-b7c3f53e9c16)
 
 ---
 
-## Design Systeem
+## Organisatie van E-commerce
 
-Decathlon gebruikt een uitgebreid design systeem als centrale bron voor alle **design-, code- en merkstandaarden**. Dit systeem heet **Vitamin Play**.
+Binnen Decathlon zijn er verschillende gespecialiseerde teams die elk verantwoordelijk zijn voor een specifiek onderdeel van de online klantreis. Enkele voorbeelden:
 
-### Wat staat er in het design systeem?
+* **Navigatie Team**
+  Werkt aan zoekfunctionaliteit en navigatiestructuren om klanten sneller bij het juiste product te brengen.
 
-* **Guidelines** voor ontwerp en gebruik
+* **Product Page Team**
+  Beheert en ontwikkelt de volledige productpagina’s.
+
+* **Overige funnelteams**
+  Meerdere teams werken samen aan de bovenste lagen van de funnel, zoals inspiratie, categorie-ervaring en landingspagina’s.
+
+Deze modulaire organisatie zorgt ervoor dat elk team diep kan focussen op één domein, terwijl ze samen een wereldwijd e-commerce platform onderhouden.
+
+---
+
+# The Stack
+
+De frontend-stack van Decathlon bestaat uit:
+
+* **Next.js**
+* **TypeScript**
+* **React**
+* **Node**
+* **Java**
+
+**Next.js** is een React-framework voor het bouwen van full-stack webapplicaties. Het combineert client-side functionaliteit met:
+
+* Server-side rendering
+* Statische generatie
+* API-routes
+
+Hierdoor is het zeer geschikt voor grote, schaalbare e-commerce platformen.
+
+Decathlon werkt vanuit één grote **monorepository** waarin dagelijks wereldwijd updates worden uitgerold.
+
+---
+
+# Design Systeem – *Vitamin Play*
+
+Decathlon gebruikt een uitgebreid design systeem als centrale bron voor:
+
+* designrichtlijnen
+* code-standaarden
+* merkidentiteit
+* componentbibliotheken
+
+Dit design systeem heet **Vitamin Play**.
+
+![WhatsApp Image 2025-11-21 at 13 37 48\_4f0a90bd](https://github.com/user-attachments/assets/17e2a842-77df-49cf-8f34-49ad8870205e)
+
+## Inhoud van het Design Systeem
+
+Het design systeem bevat:
+
+* **Guidelines**
 * **Herbruikbare componenten**
-* **Foundations** zoals typografie, spacing, kleurgebruik
-* **Design tokens** (centraal gedefinieerde waarden voor kleuren, spacing, typografie, etc.)
+* **Foundations** (typografie, spacing, kleur, iconografie)
+* **Design tokens** (centrale waardes voor styling in JSON-formaat)
 
-Designers beheren de foundations in Figma en exporteren deze naar JSON-bestanden. Developers en designers bepalen samen de namen en structuur van deze tokens—waardoor beide disciplines dezelfde “taal” spreken.
+De foundations worden door designers in Figma beheerd en automatisch geëxporteerd naar JSON. Developers en designers delen dezelfde naamconventies en werken vanuit dezelfde bron van waarheid.
 
-![WhatsApp Image 2025-11-21 at 13 37 48_4f0a90bd](https://github.com/user-attachments/assets/17e2a842-77df-49cf-8f34-49ad8870205e)
+---
 
+## Waarom een Design Systeem?
 
-### Waarom een design systeem?
+Hoewel een design systeem opzetten een grote investering is, levert het veel voordelen op:
 
-Het opzetten van een design systeem is een grote investering, maar het levert veel voordelen op:
-
-* Consistentie in de user experience over alle kanalen
-* Minder risico dat teams eigen varianten gaan bouwen
-* Veel hogere efficiëntie doordat componenten herbruikbaar zijn
-* Schaalbaarheid: één update in het design systeem wordt automatisch doorgevoerd naar alle kanalen
-* Betere samenwerking tussen design en development
+* Consistente user experience over alle kanalen
+* Minder risico op “eigen varianten” door teams
+* Hogere efficiëntie door hergebruik van componenten
+* Extreem schaalbaar — updates worden centraal doorgezet
+* Betere samenwerking tussen design en engineering
 * Hogere kwaliteit van implementaties
-* Belangrijke bijdrage aan accessibility
+* Verbeterde toegankelijkheid (accessibility)
 
-![WhatsApp Image 2025-11-21 at 13 37 48_fb7ace6a](https://github.com/user-attachments/assets/379d2bd5-508d-4b5d-a340-cdcea80fef24)
+![WhatsApp Image 2025-11-21 at 13 37 48\_fb7ace6a](https://github.com/user-attachments/assets/379d2bd5-508d-4b5d-a340-cdcea80fef24)
+![WhatsApp Image 2025-11-21 at 13 37 48\_c2302345](https://github.com/user-attachments/assets/576b0882-5a0b-4399-9e9b-fef39869518a)
 
-![WhatsApp Image 2025-11-21 at 13 37 48_c2302345](https://github.com/user-attachments/assets/576b0882-5a0b-4399-9e9b-fef39869518a)
+De code van het systeem staat op GitHub onder **Vitamin Play Web** en ondersteunt:
 
+* **React**
+* **Svelte**
+* **Vue**
 
-De code van het design systeem staat op GitHub onder de naam **Vitamin Play Web**.
-Het systeem ondersteunt o.a. **React, Svelte en Vue**.
+---
+
+# Componenten binnen een Design Systeem
+
+Een goed design systeem begint bij **low-level componenten**, omdat dit de bouwstenen zijn voor alle grotere UI-elementen.
+
+### Voorbeelden van low-level componenten:
+
+* Button
+* Toggle / Switch
+* Dropdown
+* Popover
+
+Vanaf deze basis kunnen complexere componenten worden opgebouwd.
+
+---
+
+## Richtlijnen voor het bouwen van componenten
+
+Componenten moeten voldoen aan de volgende principes:
+
+* **Composable** – flexibel combineerbaar
+* **Uitbreidbare properties** – varianten, states, configuratie
+* **Accessible** – toetsenbordvriendelijk, semantisch, correcte ARIA
+* **Themeable** – ondersteunt light/dark mode
+* **Consistent** – zelfde gedrag in alle contexten
+* **Stabiel** – API-breekpunten worden voorkomen
+* **Uitstekende documentatie** – voorbeelden, richtlijnen, code snippets
+
 
