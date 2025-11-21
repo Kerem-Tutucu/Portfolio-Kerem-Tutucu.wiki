@@ -1,7 +1,3 @@
-Hier is een opgeschoonde, goed lopende versie van jouw tekst — zelfde inhoud, maar duidelijk geordend, grammaticaal verbeterd en geschikt voor een CMD-college issue.
-
----
-
 ### Gastspreker – Decathlon (voor CMD-college)
 
 Onze gastspreker is een oud-CMD-student die momenteel werkt als **Staff Engineer bij Decathlon**. Tijdens het college vertelde hij hoe de opleiding destijds nog “Interactieve Media” heette en hoe zijn carrière zich heeft ontwikkeld richting e-commerce en engineering.
