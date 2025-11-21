@@ -4,7 +4,8 @@
 
 Onze gastspreker is een oud-CMD-student die inmiddels werkt als **Staff Engineer bij Decathlon**. Tijdens het college vertelde hij over zijn loopbaan in e-commerce engineering en het feit dat de opleiding destijds nog “Interactieve Media” heette.
 
-![WhatsApp Image 2025-11-21 at 13 37 48\_876d4111](https://github.com/user-attachments/assets/e72dce94-8bf3-4d64-815e-4df8f6b5d466)
+<img src="https://github.com/user-attachments/assets/e72dce94-8bf3-4d64-815e-4df8f6b5d466" width="600">
+
 
 ---
 
@@ -14,7 +15,7 @@ Decathlon is een **internationaal Frans retailbedrijf** gespecialiseerd in sport
 
 De afgelopen jaren richt Decathlon zich op het verbinden van fysieke winkels met digitale platformen. Online vormt daarbij een steeds belangrijker onderdeel van de totale klantreis.
 
-![WhatsApp Image 2025-11-21 at 13 37 48\_6f938bb2](https://github.com/user-attachments/assets/cd6f61e0-a2ca-4025-9dd1-043b50db175a)
+<img src="https://github.com/user-attachments/assets/cd6f61e0-a2ca-4025-9dd1-043b50db175a" width="600">
 
 Decathlon opent daarnaast een nieuw kantoor in Amsterdam. Dit kantoor focust op:
 
@@ -23,8 +24,9 @@ Decathlon opent daarnaast een nieuw kantoor in Amsterdam. Dit kantoor focust op:
 * **AI-toepassingen**
 * De internationale digitale infrastructuur van Decathlon
 
-![WhatsApp Image 2025-11-21 at 13 37 48\_57e465fb](https://github.com/user-attachments/assets/17f2f68a-ffe2-49c4-be7e-06ac9fb9f06c)
-![WhatsApp Image 2025-11-21 at 13 37 48\_3a404773](https://github.com/user-attachments/assets/11f70b99-248e-4e0a-9e56-b7c3f53e9c16)
+<img src="https://github.com/user-attachments/assets/17f2f68a-ffe2-49c4-be7e-06ac9fb9f06c" width="600">
+
+<img src="https://github.com/user-attachments/assets/11f70b99-248e-4e0a-9e56-b7c3f53e9c16" width="600">
 
 ---
 
@@ -78,7 +80,7 @@ Decathlon gebruikt een uitgebreid design systeem als centrale bron voor:
 
 Dit design systeem heet **Vitamin Play**.
 
-![WhatsApp Image 2025-11-21 at 13 37 48\_4f0a90bd](https://github.com/user-attachments/assets/17e2a842-77df-49cf-8f34-49ad8870205e)
+<img src="https://github.com/user-attachments/assets/17e2a842-77df-49cf-8f34-49ad8870205e" width="600">
 
 ## Inhoud van het Design Systeem
 
@@ -105,8 +107,9 @@ Hoewel een design systeem opzetten een grote investering is, levert het veel voo
 * Hogere kwaliteit van implementaties
 * Verbeterde toegankelijkheid (accessibility)
 
-![WhatsApp Image 2025-11-21 at 13 37 48\_fb7ace6a](https://github.com/user-attachments/assets/379d2bd5-508d-4b5d-a340-cdcea80fef24)
-![WhatsApp Image 2025-11-21 at 13 37 48\_c2302345](https://github.com/user-attachments/assets/576b0882-5a0b-4399-9e9b-fef39869518a)
+<img src="https://github.com/user-attachments/assets/379d2bd5-508d-4b5d-a340-cdcea80fef24" width="600">
+
+<img src="https://github.com/user-attachments/assets/576b0882-5a0b-4399-9e9b-fef39869518a" width="600">
 
 De code van het systeem staat op GitHub onder **Vitamin Play Web** en ondersteunt:
 
