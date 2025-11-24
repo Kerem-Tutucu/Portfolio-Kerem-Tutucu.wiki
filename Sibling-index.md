@@ -29,3 +29,12 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/sibling-index
 Ook heb ik een reduced motion toegvoegd advieseerde dyland
 
 dat heb ik gedaan met 
+
+  @media (prefers-reduced-motion: reduce) {
+    .survey-list li {
+      animation: none;
+      transform: none;
+      opacity: 1;
+    }
+  }
+}
