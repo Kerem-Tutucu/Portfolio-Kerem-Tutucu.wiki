@@ -11,36 +11,13 @@ Deze functie geeft de positie van een element binnen zijn siblings terug, waardo
 
 ### Voorbeeldcode
 
-```css
-li {
-  --delay: 0s;
+ /* Animatie */
+      --delay: 0s;
+      @supports (animation-delay: calc(sibling-index() * 0.1s)) {
+        --delay: calc(sibling-index() * 0.1s);
+      }
+      animation: slideIn 0.4s var(--delay) ease-out both;
 
-  /* Check of sibling-index wordt ondersteund */
-  @supports (animation-delay: calc(sibling-index() * 0.1s)) {
-    --delay: calc(sibling-index() * 0.1s);
-  }
-
-  background: #eef6ff;
-  width: 100%;
-  padding: 1.25rem 1rem;
-  border-radius: 12px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-
-  /* Toegepaste animatie */
-  animation: slideIn 0.8s var(--delay) ease-out both;
-}
-
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateX(-100px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-```
 
 ### Wat dit doet
 
