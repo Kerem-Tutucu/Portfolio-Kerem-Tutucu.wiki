@@ -25,3 +25,7 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/sibling-index
         transform: translate(0);
     }
 }
+
+Ook heb ik een reduced motion toegvoegd advieseerde dyland
+
+dat heb ik gedaan met 
