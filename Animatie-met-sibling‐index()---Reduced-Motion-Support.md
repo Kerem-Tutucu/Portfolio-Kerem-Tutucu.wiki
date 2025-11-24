@@ -58,7 +58,12 @@ Er is ondersteuning toegevoegd voor **`prefers-reduced-motion`**, zodat gebruike
 
 * Met **`sibling-index()`** wordt automatisch een animatievertraging per lijstitem toegepast.
 * De animatie zorgt voor een vloeiend ‘slide-in’ effect.
-* Via **`prefers-reduced-motion`** worden animaties uitgeschakeld wanneer de gebruiker dit aangeeft.
+* Via **`prefers-re
+
+https://github.com/user-attachments/assets/2c020d59-c9d9-4438-8127-ab03c483a0af
+
+duced-motion`** worden animaties uitgeschakeld wanneer de gebruiker dit aangeeft.
 * Deze combinatie maakt de component zowel visueel aantrekkelijk als toegankelijk.
+
 
 
