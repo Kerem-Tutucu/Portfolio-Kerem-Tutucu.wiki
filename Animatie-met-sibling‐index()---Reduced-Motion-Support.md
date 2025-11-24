@@ -1,36 +1,38 @@
 # Animatie met `sibling-index()` + Reduced Motion Support
 
-In deze sectie wordt uitgelegd hoe de animatie op de lijst‐items (`<li>`) is opgebouwd met behulp van **CSS sibling-index** en hoe **prefers-reduced-motion** is toegepast voor toegankelijkheid.
+In deze sectie wordt uitgelegd hoe de animatie op de lijst-items (`<li>`) is opgebouwd met behulp van **CSS `sibling-index()`** en hoe **`prefers-reduced-motion`** is toegepast voor toegankelijkheid.
 
 ---
 
 ## Animatie met `sibling-index()`
 
-Voor de lijstanimatie wordt gebruikgemaakt van de CSS-functie. Ik heb met behulp van MDN sibling-index() toegepast.
-Deze functie geeft de positie van een element binnen zijn siblings terug, waardoor je eenvoudig **geïndexeerde animatievertragingen** kunt creëren zonder extra classes of JavaScript.
+Voor de lijstanimatie wordt gebruikgemaakt van de CSS-functie `sibling-index()`.
+Met hulp van MDN-documentatie is deze functie toegepast om automatisch een animatievertraging toe te kennen op basis van de positie van het element in de lijst. Hierdoor kan een reeks elementen eenvoudig en elegant na elkaar verschijnen zonder extra classes of JavaScript.
 
 ### Voorbeeldcode
 
- /* Animatie */
-      --delay: 0s;
-      @supports (animation-delay: calc(sibling-index() * 0.1s)) {
-        --delay: calc(sibling-index() * 0.1s);
-      }
-      animation: slideIn 0.4s var(--delay) ease-out both;
+```css
+/* Animatie */
+--delay: 0s;
 
+@supports (animation-delay: calc(sibling-index() * 0.1s)) {
+  --delay: calc(sibling-index() * 0.1s);
+}
+
+animation: slideIn 0.4s var(--delay) ease-out both;
+```
 
 ### Wat dit doet
 
 * Elk `<li>`-element krijgt zijn eigen `--delay` op basis van zijn index in de lijst.
-* Daardoor verschijnen de items **stapsgewijs** na elkaar.
-* Als de browser `sibling-index()` niet ondersteunt, wordt een standaardvertraging van `0s` gebruikt zodat alles nog steeds werkt.
+* De items verschijnen daardoor **stapsgewijs** na elkaar.
+* Wanneer `sibling-index()` niet wordt ondersteund, blijft de vertraging `0s`, waardoor de functionaliteit behouden blijft.
 
 ---
 
 ## Toegankelijkheid: Reduced Motion
 
-Op advies is ook ondersteuning voor **`prefers-reduced-motion`** toegevoegd.
-Gebruikers die in hun systeeminstellingen animaties hebben uitgeschakeld of verminderd, krijgen nu een rustiger weergave zonder beweging.
+Er is ondersteuning toegevoegd voor **`prefers-reduced-motion`**, zodat gebruikers die animaties hebben uitgeschakeld of verminderd een rustigere en toegankelijkere ervaring krijgen.
 
 ### Code
 
@@ -46,16 +48,17 @@ Gebruikers die in hun systeeminstellingen animaties hebben uitgeschakeld of verm
 
 ### Uitleg
 
-* Alle animaties van de lijst worden volledig uitgeschakeld.
-* `transform` en `opacity` worden naar de eindsituatie gezet zodat alles direct zichtbaar is.
-* Dit zorgt voor een **toegankelijke en gebruiksvriendelijke ervaring** voor gebruikers die gevoelig zijn voor bewegende elementen.
+* Alle animaties binnen de lijst worden volledig uitgeschakeld.
+* `transform` en `opacity` worden direct op de eindtoestand gezet, zodat alle elementen onmiddellijk zichtbaar zijn.
+* Dit verbetert de toegankelijkheid voor gebruikers die gevoelig zijn voor beweging of animatie.
 
 ---
 
 ## Samenvatting
 
-* **`sibling-index()`** maakt het eenvoudig om animaties automatisch te vertragen per lijstitem.
-* De animatie zorgt voor een vloeiend *slide-in* effect.
-* Met **`prefers-reduced-motion`** worden animaties netjes uitgeschakeld wanneer de gebruiker dat wenst.
-* Dit maakt de component zowel visueel aantrekkelijk als toegankelijk.
+* Met **`sibling-index()`** wordt automatisch een animatievertraging per lijstitem toegepast.
+* De animatie zorgt voor een vloeiend ‘slide-in’ effect.
+* Via **`prefers-reduced-motion`** worden animaties uitgeschakeld wanneer de gebruiker dit aangeeft.
+* Deze combinatie maakt de component zowel visueel aantrekkelijk als toegankelijk.
+
 
