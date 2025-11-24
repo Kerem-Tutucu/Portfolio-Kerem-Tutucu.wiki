@@ -1,0 +1,6 @@
+Issue [Routes & componenten structuur](https://docs.fdnd.nl/conventies.html#routes--componenten-structuur) (🏷️ @ju5tu5)
+Issue [Clean components](https://docs.fdnd.nl/conventies.html#componenten) (🏷️ @ju5tu5)
+Issue [Dynamic color palette](https://docs.fdnd.nl/conventies.html#create-a-rich-dynamic-color-palet-with-custom-properties) (🏷️ @suustenvoorde)
+Issue [CSS Nesting](https://docs.fdnd.nl/conventies.html#css-nesting) (🏷️ @suustenvoorde)
+Issue [The new responsive](https://docs.fdnd.nl/conventies.html#the-new-responsive) (🏷️ @joostf)
+Issue [Avoid the use of :global](https://docs.fdnd.nl/conventies.html#avoid-global-in-css) (🏷️ @joostf)
