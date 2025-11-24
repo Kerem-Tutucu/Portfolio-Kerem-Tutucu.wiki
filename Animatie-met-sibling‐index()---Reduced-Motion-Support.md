@@ -6,7 +6,7 @@ In deze sectie wordt uitgelegd hoe de animatie op de lijst‐items (`<li>`) is o
 
 ## Animatie met `sibling-index()`
 
-Voor de lijstanimatie wordt gebruikgemaakt van de CSS-functie [`[sibling-index()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/sibling-index)`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/sibling-index).
+Voor de lijstanimatie wordt gebruikgemaakt van de CSS-functie. Ik heb met behulp van MDN sibling-index() toegepast.
 Deze functie geeft de positie van een element binnen zijn siblings terug, waardoor je eenvoudig **geïndexeerde animatievertragingen** kunt creëren zonder extra classes of JavaScript.
 
 ### Voorbeeldcode
