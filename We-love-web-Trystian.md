@@ -147,3 +147,9 @@ Componenten moeten voldoen aan de volgende principes:
 * **Uitstekende documentatie** – voorbeelden, richtlijnen, code snippets
 
 
+
+	1.	Ik heb geleerd hoe Decathlon zijn e-commerce organisatie opsplitst in gespecialiseerde teams die samen een wereldwijd platform onderhouden.
+	2.	Ik begrijp nu waarom een design systeem zoals Vitamin Play essentieel is voor schaalbaarheid, consistentie en samenwerking tussen designers en developers.
+	3.	Ik heb inzicht gekregen in de moderne frontend-stack van Decathlon, waaronder Next.js, TypeScript en een grote monorepo-structuur.
+	4.	Ik heb geleerd welke principes belangrijk zijn bij het bouwen van professionele UI-componenten, zoals accessibility, composability en consistente documentatie.
+
